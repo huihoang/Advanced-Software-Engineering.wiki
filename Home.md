@@ -1,7 +1,9 @@
-Welcome to the Advanced-Software-Engineering wiki!
+## Welcome to the Advanced-Software-Engineering wiki!
 
-Project Name: 
+**Project Name:** 
 
-Slogan: "No code, no bug"
+**Team Name:**
 
-Description: 
+**Slogan: "No code, no bug"**
+
+**Description:** ...
