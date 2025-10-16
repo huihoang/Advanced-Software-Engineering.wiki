@@ -1,9 +1,9 @@
 ## Welcome to the Advanced-Software-Engineering wiki!
 
-**Project Name:** 
+**Project Name:** Chưa chọn
 
-**Team Name:**
+**Team Name:** Idea Team
 
-**Slogan: "No code, no bug"**
+**Slogan: "Keep calm and Sprint On"**
 
 **Description:** ...
